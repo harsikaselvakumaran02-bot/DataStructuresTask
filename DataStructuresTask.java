@@ -1,5 +1,6 @@
 import java.util.Scanner;
 // Array operations branch
+// Sorting logic branch
 public class DataStructuresTask {
 
     public static void main(String[] args) {
